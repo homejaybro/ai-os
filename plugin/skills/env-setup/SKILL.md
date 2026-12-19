@@ -1,6 +1,6 @@
 ---
 name: env-setup
-description: ai-os 專案遇到這些情況時讀：新電腦要裝工具（Node、Git、CodeGraph、ai-os 外掛）、新階段開工前檢查套件與工具更新、開案初始化的版控規範、依技術棧追加 MCP、工具失效要降級、存檔把關（hook）行為異常。
+description: ai-os 專案遇到這些情況時讀：新電腦要裝工具（Node、Git、CodeGraph、ai-os 外掛）、新階段開工前檢查套件與工具更新、開案初始化的版控規範、依技術棧追加 MCP、存檔把關（hook）行為異常。
 ---
 
 # 環境與版控
@@ -62,10 +62,6 @@ _管理/  _產出/  _開發檔案/  程式碼目錄  技術棧設定檔
 |---|---|
 | Chrome 整合 | 使用者要你操作他自己的 Chrome 時才需要：安裝 [Claude in Chrome 擴充套件](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn)，session 內輸入 `/chrome` |
 | GitHub 自動測試 | 網站專案開案時附 `.github/workflows/test.yml`（push／PR 到主線自動跑 typecheck → unit test → build → Playwright）。開案初始化會補好 `playwright.config.ts` 的 `webServer` 與需要的測試用環境變數；骨架完成前會紅，屬正常 |
-
-## 三、工具降級
-
-Supabase MCP 不能用 → 改用 Supabase CLI（如 `supabase db push`）；CLI 也不能用才請使用者在 Dashboard 貼上執行。
 
 ## 四、存檔把關（hook）
 
